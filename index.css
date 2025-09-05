@@ -1,0 +1,152 @@
+html {
+    min-height: 100%;
+    background-attachment: fixed;
+    background: linear-gradient(#2c3e50, #3498db);
+}
+
+body {
+    margin: 0px;
+    border: 0px;
+    /* background: linear-gradient(#2c3e50, #3498db); */
+    min-height: 100%;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    width: 90%; /*from total width of the screen width = auto */
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0px;
+}   
+
+
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #0d47a1;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 1em;
+}
+
+label {
+    margin-bottom: 5px; /* Restored space between label and input */
+    font-weight: bold;
+    color: #555;
+    text-align: left; /* Aligns label text to the left */
+}
+
+input[type = 'text'],
+input[type = 'date'],
+input[type = 'time'],
+textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #3498db;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f3f4f6;
+    margin-bottom: 15px;
+}
+
+input[type = 'text']:focus,
+input[type = 'date']:focus,
+input[type = 'time']:focus,
+textarea:focus {
+    border-color: #ff5722;
+    outline: none;
+}
+
+.submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #ff6b00;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    /* grid-column: 1 / -1; */
+    margin-top: 15px; /* Adds some space above the button */
+}
+
+.submit:hover {
+    background-color: #e65c00;
+}
+
+/* Hides the <br> tags as they are not needed for spacing with CSS Grid */
+/* form br {
+    display: none;
+} */
+
+.hidden {
+    display: none;
+}
+
+
+#invite-container {
+    background-color: white;
+    border: 5px solid #e74c3c;
+    border-radius: 15px;
+    padding: 40px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center; 
+    color: #333;
+}
+
+#invite-container .invitation-header { /* Target the h1 by class */
+    color: #e74c3c; /* Reddish-orange color */
+    font-size: 2.8em;
+    margin: 0;
+}
+
+#invite-container h3 {
+    color: #333;
+    font-weight: 600; /* Bolder than normal */
+    font-size: 1.2em;
+    margin: 5px 0 20px 0; /* Space it out */
+}
+
+#invite-container h2 {
+    color: #2c3e50; /* Dark blue */
+    font-size: 2.5em;
+    margin: 0 0 25px 0;
+}
+
+#invite-container p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    margin: 10px 0;
+    color: #555; /* Slightly lighter than black */
+}
+
+#invite-date {
+    color: #e74c3c; /* Reddish-orange color */
+    font-weight: bold;
+}
+
+
+#invite-description {
+    margin-top: 20px;
+}
